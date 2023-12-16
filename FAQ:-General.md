@@ -1,0 +1,8 @@
+Why am I not allowed to delete anything in the application?
+---
+
+Monta is meticulously designed to restrict data deletion within the application, emphasizing a customer-centric approach that values the preservation of historical data. This strategy is pivotal in sectors like transportation and logistics, where access to data from previous months is crucial for analytics, forecasting, and making informed decisions to maintain a competitive edge.
+
+To facilitate effective data management without the need for deletion, Monta offers various features. For instance, the Order Planning screen smartly displays only Available and In-Progress orders, automatically shifting completed orders away from the view for billing purposes. The application also incorporates numerous History tables, allowing for the systematic storage and easy retrieval of historical records whenever needed.
+
+Additionally, Monta includes selective purge settings, allowing for the automatic removal of non-essential data after a set period while retaining crucial information. This feature ensures that while some data is purged to optimize system performance and maintain efficiency, essential historical data crucial for long-term analysis and decision-making is preserved. This dual approach of data retention and selective purging underscores Monta's commitment to providing a powerful, user-friendly experience and reinforces its dedication to empowering users with reliable data management tools.
